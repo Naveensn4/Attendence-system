@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+openpyxl
+cryptography
+opencv-python-headless
+numpy
